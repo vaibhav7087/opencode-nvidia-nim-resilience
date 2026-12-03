@@ -1,0 +1,25 @@
+{
+  "name": "opencode-nvidia-nim-resilience",
+  "version": "1.0.0",
+  "description": "Single-key NVIDIA NIM resilience plugin for OpenCode (RPM pacing, priority queue, exponential backoff, SSE first-token guard, and mid-stream auto-resume).",
+  "type": "module",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "nvidia",
+    "nvidia-nim",
+    "resilience",
+    "rate-limit"
+  ],
+  "license": "MIT"
+}

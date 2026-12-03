@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "rpmLimit": 36,
+  "minRequestIntervalMs": 450,
+  "maxConcurrent": 2,
+  "maxRetries": 20,
+  "backgroundMaxRetries": 3,
+  "maxRetryElapsedMs": 1200000,
+  "baseDelayMs": 2500,
+  "rateLimitBaseDelayMs": 6000,
+  "overloadBaseDelayMs": 4000,
+  "maxDelayMs": 90000,
+  "jitterRatio": 0.25,
+  "attemptHeaderTimeoutMs": 90000,
+  "firstTokenTimeoutMs": 120000,
+  "chunkTimeoutMs": 180000,
+  "autoResumeOnMidStreamError": true,
+  "maxMidStreamResumes": 6,
+  "autoResumeDelayMs": 4000,
+  "showToasts": true,
+  "enableLogging": true
+}
